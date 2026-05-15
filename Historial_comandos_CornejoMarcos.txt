@@ -34,7 +34,7 @@ Division: 116
 Turno: Manana
 EOF
 git add .
-git commit -m "docs: Agregados datos del alumno al README.md"
+git commit -m "DOCS: Agregados datos del alumno al README.md"
 mkdir -p Arbol/{imagenes/{fotos,peliculas},documentos,musica}
 touch Arbol/documentos/proyecto.docx Arbol/documentos/proyecto.pdf
 echo 'mkdir -p Arbol/{imagenes/{fotos,peliculas},documentos,musica}' > script_dir.sh
