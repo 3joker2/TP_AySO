@@ -16,8 +16,8 @@ whoami
 grep marcos /etc/passwd | awk -F: '{print $2}' > datos_usuario.txt
 echo "Usuario=$(whoami)" >> datos_usuario.txt
 git add .
-git config user.email 3joker2@github.com
-git config user.name 3joker2
+git config --global user.email 3joker2@github.com
+git config --global user.name 3joker2
 git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
 git status
 grep "model name" /proc/cpuinfo | head -n1 > info_pc.txt
@@ -34,11 +34,16 @@ Division: 116
 Turno: Manana
 EOF
 git add .
-git commit -m "DOCS: Agregados datos del alumno al README.md"
+git commit -m "docs: Agregados datos del alumno al README.md"
 mkdir -p Arbol/{imagenes/{fotos,peliculas},documentos,musica}
 touch Arbol/documentos/proyecto.docx Arbol/documentos/proyecto.pdf
 echo 'mkdir -p Arbol/{imagenes/{fotos,peliculas},documentos,musica}' > script_dir.sh
 chmod +x script_dir.sh
 git add .
 git commit -m "ADD: Anadiendo script"
+git push origin main
+history -a
+cp ~/.bash_history Historial_comandos_CornejoMarcos.txt
+git add .
+git commit -m "ADD: Agregado historial de comandos"
 git push origin main
